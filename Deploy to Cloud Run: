@@ -1,0 +1,8 @@
+gcloud run deploy inventory-backend \
+    --image gcr.io/<project-id>/inventory-backend \
+    --platform managed \
+    --region us-central1 \
+    --allow-unauthenticated
+oud Run provides live HTTPS backend URL.
+(Used: https://inventory-backend-gcp.run.app
+)
